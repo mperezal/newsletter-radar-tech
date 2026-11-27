@@ -1,0 +1,155 @@
+RADAR TECH · Nº 001
+21 de noviembre de 2026 · autoconsumo · 1 correo por semana
+
+MENOS FUENTES, MEJORES DECISIONES
+
+Doce fuentes no son un sistema: son una lista de deberes. Esta primera
+entrega es el mapa de lo que de verdad mueve mi criterio técnico, el filtro
+para quedarme con tres y una rutina de una hora que puedo sostener un
+viernes cualquiera.
+
+
+01 · MADUREZ — Qué está madurando (y qué es humo)
+
+Para decidir qué mirar, qué esperar y qué no tocar todavía.
+
+- InfoQ Trends Reports (anual, gratis)
+  Arquitectura, diseño, IA/ML y datos con el modelo innovators → laggards.
+  Una foto al año; la uso para saber si algo ya es mainstream o sigue siendo
+  una apuesta.
+  https://www.infoq.com/trends/
+
+- Thoughtworks Technology Radar (semestral, gratis)
+  El más leído del sector. Adopt / Trial / Assess / Hold con criterio de
+  consultoría: sirve para discutir una decisión de stack, no para hacerse
+  fan de una herramienta.
+  https://www.thoughtworks.com/radar
+
+- CNCF Technology Radar (irregular, gratis)
+  Filtro de infraestructura y cloud nativo: separa lo adoptado de lo
+  experimental dentro del ecosistema. Publica a saltos, así que se usa como
+  foto, no como señal viva.
+  https://radar.cncf.io/
+
+- Gartner Hype Cycle · Forrester Wave (anual, de pago)
+  El idioma que hablan las grandes empresas. Sirven para traducir hacia
+  arriba, no para elegir tecnología: sesgo de analista, informes caros y
+  resúmenes públicos muy maquillados.
+  https://www.gartner.com/en/research/methodologies/gartner-hype-cycle
+
+
+02 · PULSO REAL — Qué se usa de verdad, no qué se vende
+
+Encuestas grandes y datos de plataforma.
+
+- Stack Overflow Developer Survey (anual, gratis)
+  La foto más grande del oficio: lenguajes, frameworks, salarios y uso de IA
+  en el flujo de trabajo. La referencia para no confundir mi burbuja con el
+  mercado. Los pulse surveys tapan los huecos entre ediciones.
+  https://survey.stackoverflow.co/
+
+- State of JS · State of CSS (anual, gratis)
+  Detalle por ecosistema: uso, satisfacción y hastío. Especialmente bueno
+  para ver herramientas que todo el mundo usa pero nadie quiere mantener.
+  https://stateofjs.com/
+
+- JetBrains Developer Ecosystem (anual, gratis)
+  Muestra grande y metodología explícita. Buen contraste con Stack Overflow:
+  cuando las dos coinciden, la señal es sólida; cuando no, hay sesgo que
+  investigar.
+  https://www.jetbrains.com/lp/devecosystem-2025/
+
+- GitHub Octoverse (anual, gratis)
+  Qué crece de verdad: lenguajes, proyectos, actividad por región. No es una
+  encuesta, es la plataforma hablando de sí misma; otra clase de verdad,
+  igual de útil.
+  https://octoverse.github.com/
+
+
+03 · CADA SEMANA — Análisis, no titulares
+
+Cuatro fuentes. Con dos basta para ir bien; con las cuatro, sobra.
+
+- The Pragmatic Engineer (semanal, gratis + pago)
+  Gergely Orosz escribe con fuentes, experiencia y sin épica de LinkedIn.
+  La mejor relación señal/ruido para entender cómo se trabaja de verdad en
+  tecnología.
+  https://www.pragmaticengineer.com/
+
+- Simon Willison's Weblog (casi diario, gratis)
+  IA aplicada en crudo: lo que funciona hoy, con código y sin hype. La
+  fuente que más me ha cambiado la forma de construir con modelos.
+  https://simonwillison.net/
+
+- TLDR + Import AI (diario / semanal, gratis)
+  Dos resúmenes con propósitos distintos: TLDR para el barrido rápido,
+  Import AI (Jack Clark) para IA con contexto técnico y político. Se leen en
+  diagonal.
+  https://tldr.tech/ · https://importai.substack.com/
+
+- Hacker News · MIT Technology Review · Ars Technica (tiempo real, gratis + pago)
+  HN es lo más rápido y lo más ruidoso: vale por los comentarios de los
+  hilos con tracción, no por la portada. Las dos revistas dan contexto cuando
+  el tema importa de verdad.
+  https://news.ycombinator.com/ · https://www.technologyreview.com/
+
+
+04 · INVESTIGACIÓN — Leer poco, leer con una pregunta
+
+Sin pregunta concreta, es procrastinación con PDF.
+
+- Hugging Face Daily Papers (diario, gratis)
+  Curaduría con discusión: mejor entrada que arXiv a pelo. Diez minutos para
+  saber si el paper toca mi problema antes de abrir el PDF.
+  https://huggingface.co/papers
+
+- arXiv (cs.AI · cs.LG) (continuo, gratis)
+  El origen, sin filtro ni resumen. Útil para seguir una línea concreta y
+  para comprobar si lo que cuenta un titular existe de verdad en el abstract.
+  https://arxiv.org/list/cs.AI/recent
+
+
+EL FILTRO DE TRES — Una de cada fila. Nada más.
+
+- Madurez: InfoQ Trends o Thoughtworks Radar
+  Una foto al año, sin ruido de proveedor.
+- Pulso: Stack Overflow Survey, con Octoverse como contraste
+  Mercado, no opinión.
+- Semanal: The Pragmatic Engineer
+  O TLDR si la semana va mal de tiempo.
+
+Todo lo demás se consulta con una pregunta concreta, no por costumbre.
+
+
+LA HORA DEL VIERNES — 60 minutos, cuatro tramos
+
+Si un tramo se salta, se salta entero. No se compensa el domingo.
+
+- 00–20  Radar
+  Una sola pregunta: ¿algún hold ha pasado a trial? Si no, se cierra.
+- 20–40  Análisis
+  Un correo de Pragmatic y un artículo. No tres. Lo que no se termina, no
+  entra.
+- 40–50  Dato
+  Una gráfica del survey o del Octoverse: la que contradiga mi intuición, no
+  la que la confirme.
+- 50–60  Captura
+  Una nota en PAER/Fuentes de Conocimiento: idea, por qué importa, qué
+  decisión cambia. Sin nota, no cuenta.
+
+
+REGLAS DE RUIDO
+
+1. Nada entra si no cambia una decisión, un argumento o una práctica.
+2. Hacker News no se lee: se consulta con una pregunta delante.
+3. Si una fuente solo confirma lo que ya pienso, es un espejo, no un radar.
+4. Un paper por semana como máximo, y siempre con una pregunta.
+
+
+En el Nº 002, si esto aguanta: el flujo RSS que convierte estas fuentes en un
+solo correo, y las cinco cuentas que sí sigo. Si no aporta, se muere en el
+Nº 003: es para mí, no para crecer.
+
+—
+RADAR TECH · Nº 001 · 21·11·2026
+Autoconsumo. Un correo cada viernes. Responder = sugerir una fuente.
