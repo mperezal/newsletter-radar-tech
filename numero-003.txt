@@ -1,0 +1,188 @@
+RADAR TECH · Nº 003 — De pedir ayuda a dirigir agentes
+26 de diciembre de 2026 · autoconsumo · 1 correo por semana
+
+La foto fija de siempre, con dos cambios marcados. Después, un apartado
+nuevo: cómo se dirige a varios agentes de IA a la vez y con qué
+herramientas. Y cuatro novedades, solo de lo que ya vigilamos.
+
+
+LA FOTO FIJA · PARA HACER WEBS (moldes y piezas)
+
+Un framework (Next.js, Vue, Angular) es un molde: te da la forma para hacer
+una web. Una librería (React) es una pieza suelta.
+
+- Lo más usado hoy: Node.js 46 % (ejecuta JavaScript) y React 42 %
+  (construye la interfaz). Luego Next.js 21 % (React con estructura), Vue
+  17 % y Angular 16 % (frameworks completos). (Stack Overflow 2026)
+- Esto ha cambiado. Ha salido State of JS 2026. Vite (el empaquetador que
+  junta los ficheros y sirve la web) ya es el más usado, con 88 %, y repite
+  entre los más queridos: 97 % de satisfacción. React lo usa el 86 % y su
+  nota es 70 %. webpack (lo mismo que Vite) se usa casi igual que Vite, pero
+  su nota es 21 %. Next.js lo usa el 60 % y su nota baja a 49 %. Astro
+  (framework de webs de contenido) tiene un 95 % y Solid (librería de
+  interfaz), un 91 %.
+- Por detrás: Node.js manda. Express (servidor en Node.js) lo ha usado el
+  80 %. Hono (servidor ligero) tiene una nota del 96 %. (State of JS 2026)
+  FastAPI (servidor en Python) lo usa el 18 %. (Stack Overflow 2026)
+
+
+LA FOTO FIJA · PARA TRABAJAR (programas y armarios de datos)
+
+- Para escribir código: gana VS Code (el editor), con 71 %. (Stack Overflow
+  2026) Para montar la web: gana Vite.
+- Esto ha cambiado. Para probar: Jest (pruebas de JavaScript) sigue primero
+  con 78 %, pero Vitest (pruebas con Vite) ya está en 75 % y Playwright
+  (pruebas en navegador) en 72 %. (State of JS 2026)
+- Para guardar datos: PostgreSQL supera a MySQL (ambas son bases de datos
+  relacionales). PostgreSQL 59 %, MySQL 54 %. (JetBrains 2026) Una base de
+  datos es el armario donde guardas todo.
+
+
+LA FOTO FIJA · PARA IA (ayudantes)
+
+Un agente (Claude Code, Copilot) es un programa que hace tareas solo. Un
+token es un trocito de texto. La IA cobra por trocitos.
+
+- Lo más usado: Claude Code 66 % (agente en la terminal) y GitHub Copilot
+  59 % (asistente en el editor). Para organizar agentes: LangChain 30 %
+  (librería para encadenar modelos) y el kit de OpenAI 24 %. Para
+  automatizar: Make 39 % y n8n 33 % (bloques que conectan servicios). (Stack
+  Overflow 2026)
+- De quienes eligen modelo a mano en Copilot, el 61 % usa más de uno. En
+  septiembre había 47 modelos en uso en los planes de pago. (Octoverse 2026)
+- Más de la mitad de los desarrolladores con empleo usa agentes en más del
+  60 % de sus tareas. (JetBrains 2026)
+
+
+NUEVO APARTADO · GESTIÓN DE IA — Dirigir agentes: el nuevo oficio
+
+Hasta ahora hablabas con un ayudante. Ahora repartes trabajo entre varios y
+decides. El patrón se repite en casi todas las herramientas: un agente
+coordina, otros ejecutan en carpetas separadas (worktrees, copias de trabajo
+del mismo proyecto) y solo te avisan cuando hace falta una decisión tuya.
+
+- Orca
+  (Código abierto (MIT) · Mac, Windows, Linux y móvil)
+  Una mesa de trabajo para tener a Claude Code, Codex y otros agentes en
+  paralelo, cada uno en su copia del proyecto. Le das una tarea grande a
+  uno, la reparte entre varios y te trae el resultado. Sus Bots aceptan
+  encargos por chat, correo u horario.
+  Para quien ya paga un agente y quiere varios a la vez, con las piezas a la
+  vista. La app usa tus propias suscripciones; no he encontrado una página
+  pública de precios.
+  Versión 1.4.323, 25/12/2026
+  https://orca.dev/
+
+- Conductor
+  (App gratis en local · nube en planes de pago · Mac y iPhone)
+  La misma idea, con un estreno interesante: los Conductors. Son chats de
+  larga duración que dirigen a tus otros agentes, siguen su trabajo y te
+  preguntan solo lo que no pueden decidir.
+  Para quien vive en Mac y prefiere delegar también el seguimiento. Ojo: el
+  4 de noviembre anunció su cierre al entrar en Meta y el 13 dio marcha
+  atrás.
+  Novedad del 18/12/2026
+  https://www.conductor.build/changelog/0.107.0-introducing-conductors
+
+- Paradev (antes Superset)
+  (Código abierto (MIT) · gratis en local · Pro 20 $ por usuario y mes)
+  Otra mesa para agentes en paralelo, en tu equipo o en la nube. Desde el 4
+  de noviembre su licencia es abierta de verdad: antes podías leer el
+  código, pero con límites de uso.
+  Para quien quiere poder cambiar la herramienta o alojarla. Nube, móvil y
+  automatizaciones van en el plan Pro.
+  Cambio de licencia, 4/11/2026
+  https://paradev.com/blog/paradev-is-now-mit
+
+- Projects en la app de GitHub Copilot
+  (Vista previa pública · Copilot Pro 10 $ al mes)
+  Das un objetivo y el contexto (repositorios, diseños, notas) y Copilot
+  lanza los agentes que hagan falta.
+  Para equipos que ya viven en GitHub. No he podido confirmar si Projects
+  entra en el plan gratis.
+  GitHub, 28/10/2026
+  https://github.blog/changelog/2026-10-28-github-copilot-app-universe-releases/
+
+- Claude Code, sin instalar otra app
+  (Vista previa, beta o experimental, según la función)
+  Trae varias formas de repartir trabajo. Con claude agents ves todas tus
+  sesiones en una pantalla y cuáles te esperan. Los equipos de agentes
+  comparten lista de tareas y se escriben entre ellos. Projects coordina el
+  trabajo desde una sola conversación, normalmente en la nube.
+  Para quien ya lo usa: empieza por la pantalla de sesiones. Los equipos
+  vienen apagados y gastan bastantes más trocitos. Projects está en beta
+  para planes de pago.
+  Documentación oficial, consultada el 26/12/2026
+  https://code.claude.com/docs/en/agents
+
+- La tendencia de fondo: estas apps nacen y mueren rápido
+  (Una señal, no una herramienta)
+  La empresa de Vibe Kanban, uno de los primeros tableros para agentes,
+  cerró en abril: muchos usuarios gratis y ningún modelo de negocio que la
+  convenciera. El proyecto sigue en manos de la comunidad. Conductor estuvo
+  nueve días con fecha de cierre.
+  Decisión: elige una mesa que deje el trabajo en tu Git y use tus propias
+  cuentas. Así, si cierra, cambias de mesa y pierdes poco.
+  Vibe Kanban, 10/04/2026
+  https://www.vibekanban.com/blog/shutdown
+
+Regla para empezar (criterio, no dato)
+1. Dos o tres agentes, no diez. El límite es lo que puedes revisar, no lo
+   que pueden escribir.
+2. Un encargo por agente, con un final comprobable: qué entrega y cómo sabes
+   que está bien.
+3. Que pregunten antes de borrar, publicar o gastar.
+
+
+NOVEDADES · SOLO DE ESAS HERRAMIENTAS — 4 noticias del último mes
+
+1 · Montar la web — Next.js jubila webpack
+Next.js 17 saldrá a principios de 2027 y solo funcionará con Turbopack (su
+propio empaquetador). Ya hace el 90 % de los montajes en producción de
+Next.js 16. La versión 16 tendrá arreglos hasta finales de 2028. Si tienes
+un proyecto con ajustes de webpack, planifica el cambio; si no, no hagas
+nada.
+(Next.js, 16/12/2026)
+https://nextjs.org/blog/deprecating-webpack-support-as-nextjs-moves-to-turbopack
+
+2 · Seguridad — Actualiza Next.js hoy, no en enero
+Hay parches para ocho fallos, cinco de gravedad alta. Uno puede filtrar
+credenciales y otros pueden tumbar la web. Las versiones buenas son la
+16.5.2 y la 15.5.31, o posteriores. Además avisan: el proxy (el portero que
+filtra las visitas) no sirve como única cerradura. Comprueba los permisos
+junto a los datos.
+(Next.js, 15/12/2026)
+https://nextjs.org/blog/december-2026-security-release
+
+3 · Automatizar — n8n 3 ya es estable, y rompe cosas
+Es estable desde el 26 de noviembre. Si lo alojas tú, ahora exige Docker.
+Desaparecen bloques antiguos, como Function y Cron: un flujo publicado que
+los use no arranca tras actualizar. Antes de dar el salto, abre Settings >
+Migration Report en tu versión 2 y arregla lo que salga.
+(n8n, versión estable del 26/11/2026)
+https://docs.n8n.io/changelog/v30-breaking-changes
+
+4 · La foto — State of JS cumple diez años y quizá se despide
+Vite adelanta a webpack y a React. Pero cuidado al comparar: este año
+respondieron 2.627 personas, muchas menos que en 2025. Su autor duda de que
+tenga sentido preguntar qué librería usas cuando cada vez más la elige la
+IA. No sabe si habrá edición de 2027.
+(State of JS 2026, encuesta del 5/11 al 5/12)
+https://2026.stateofjs.com/en-US/conclusion/
+
+En una línea:
+- Claude Opus 5.6 y Sonnet 5.6 salieron el 21 de diciembre al mismo precio
+  que los 5.5. Hasta el 3 de enero, los planes de pago que cumplen
+  requisitos tienen hasta el doble de uso. (Anthropic)
+  https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6
+- Playwright 1.66 (pruebas en navegador) deja decidir cuántas veces se
+  repite una prueba según el error que dé. (Playwright)
+  https://github.com/microsoft/playwright/releases/tag/v1.66.0
+
+—
+Transparencia: este número lo ha preparado un agente de IA que trabaja
+dentro de Orca. Los datos salen de las webs oficiales enlazadas; no he
+probado las otras herramientas.
+
+RADAR TECH · Nº 003 · 26·12·2026
+Autoconsumo. Un correo cada 6 días, si hay número nuevo. Responder = sugerir una fuente.

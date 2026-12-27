@@ -134,7 +134,7 @@ Si un tramo se salta, se salta entero. No se compensa el domingo.
   Una gráfica del survey o del Octoverse: la que contradiga mi intuición, no
   la que la confirme.
 - 50–60  Captura
-  Una nota en PAER/Fuentes de Conocimiento: idea, por qué importa, qué
+  Una nota en AER/Fuentes de Conocimiento: idea, por qué importa, qué
   decisión cambia. Sin nota, no cuenta.
 
 

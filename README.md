@@ -15,7 +15,7 @@ xAPI, IEEE LTSC… quedan fuera a propósito).
 | `numero-001.txt` | Alternativa en texto plano del Nº 001 |
 | `numero-002.html` | Nº 002: cabecera fija + 4 novedades de las herramientas (enviado 2026-11-21) |
 | `numero-002.txt` | Alternativa en texto plano del Nº 002 |
-| `enviar.py` | Envía el número por Gmail SMTP con las credenciales de `nas/.env` |
+| `enviar.py` | Envía el número por Gmail SMTP con las credenciales de `nas/.env.newsletter-radar`; no repite un número ya enviado |
 
 El Nº 001 es el mapa de fuentes: madurez (InfoQ, Thoughtworks, CNCF,
 Gartner/Forrester), pulso real (Stack Overflow, State of JS/CSS, JetBrains,
@@ -25,11 +25,13 @@ tres y la rutina de 60 minutos del viernes.
 
 ## Enviar
 
-Envío manual (también lo usa el cron del NAS):
+Envío manual (también lo usa el cron del NAS). Si va bien, anota el número en
+`logs/.ultimo-enviado`; un número que ya consta no se envía (código 3) salvo
+con `--reenviar`:
 
 ```bash
 cd /workspace/proyectos-generales/newsletter-radar-tech
-/workspace/.python/versions/cpython-3.12.15-linux-x86_64-gnu/bin/python3 enviar.py numero-002.html
+/workspace/.python/versions/cpython-3.12.15-linux-x86_64-gnu/bin/python3 enviar.py numero-003.html
 ```
 
 ## Cron cada 6 días (NAS)
@@ -38,18 +40,19 @@ Instalado el 2026-11-21. Doc: `nas/docs/newsletter-radar-tech.md`,
 plantilla: `nas/templates/cron.d-newsletter-radar`.
 
 - El cron entra a diario a las 07:05; `scripts/cada-6-dias.sh` solo envía si
-  pasaron 6 días desde el sello `logs/.ultima-ejecucion`.
-- Envía el `numero-*.html` más reciente (cuando haya Nº 003, lo coge solo).
-- Si en 6 días no hay número nuevo, reenvía el último (limitación v1).
+  pasaron 6 días (con 2 h de margen) desde el sello `logs/.ultima-ejecucion`.
+- Envía el `numero-*.html` con el número más alto (cuando haya Nº 003, lo coge solo).
+- Si no hay número nuevo, no envía y lo dice en el log. El sello no se renueva:
+  el siguiente número sale en el primer chequeo tras crearlo.
 - Primer envío automático: **2026-11-27 07:05**.
 
 Ensayo sin enviar:
 
 ```bash
-/workspace/.python/versions/cpython-3.12.15-linux-x86_64-gnu/bin/python3 enviar.py numero-001.html --dry-run
+/workspace/.python/versions/cpython-3.12.15-linux-x86_64-gnu/bin/python3 enviar.py numero-001.html --dry-run --reenviar
 ```
 
-Credenciales: `GMAIL_USER` y `N8N_GMAIL_APP_PASSWORD` de `nas/.env`. Destino
+Credenciales: `GMAIL_USER` y `N8N_GMAIL_APP_PASSWORD` de `nas/.env.newsletter-radar`. Destino
 por defecto, el mismo buzón; se puede cambiar con `--to`.
 
 ## Hacer el Nº 002

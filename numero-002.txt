@@ -7,38 +7,45 @@ Debajo, solo novedades de esas herramientas. Nada más.
 
 LA FOTO FIJA · PARA HACER WEBS (moldes y piezas)
 
-Un framework es un molde: te da la forma para hacer una web.
-Una librería es una pieza suelta.
+Un framework (Next.js, Vue, Angular) es un molde: te da la forma para hacer
+una web. Una librería (React) es una pieza suelta.
 
-- Lo más usado hoy: Node.js 46 % y React 42 %. Luego Next.js 21 %, Vue 17 %,
-  Angular 16 %. (Stack Overflow 2026)
-- State of JS 2025 añade: React lo usa el 84 %, pero pierde cariño. Vite lo
-  usa el 84 % y es el más querido. Va a pasar a React. Webpack se usa mucho,
+- Lo más usado hoy: Node.js 46 % (ejecuta JavaScript) y React 42 % (construye
+  la interfaz). Luego Next.js 21 % (React con estructura), Vue 17 % y
+  Angular 16 % (frameworks completos). (Stack Overflow 2026)
+- State of JS 2025 añade: React lo usa el 84 %, pero pierde cariño. Vite (el
+  empaquetador que junta los ficheros y sirve la web) lo usa el 84 % y es el
+  más querido. Va a pasar a React. webpack (lo mismo que Vite) se usa mucho,
   pero la gente lo sufre. Next.js se usa mucho (59 %), pero su nota cae de
-  68 % a 55 %. Solid lo usa el 10 %, pero lleva 5 años con la nota más alta.
-  Astro tiene nota muy alta.
-- Por detrás: Node.js manda. Express se usa mucho. FastAPI sube con Python.
-  Hono gusta mucho aunque se usa poco.
+  68 % a 55 %. Solid (librería de interfaz) lo usa el 10 %, pero lleva 5 años
+  con la nota más alta. Astro (framework de webs de contenido) tiene nota muy
+  alta.
+- Por detrás: Node.js manda. Express (servidor en Node.js) se usa mucho.
+  FastAPI (servidor en Python) sube. Hono (servidor ligero) gusta mucho
+  aunque se usa poco.
 
 
 LA FOTO FIJA · PARA TRABAJAR (programas y armarios de datos)
 
-- Para escribir código: gana VS Code. De lejos.
+- Para escribir código: gana VS Code (el editor). De lejos.
 - Para montar la web: gana Vite. Pierde webpack.
-- Para probar: Jest se usa más (74 %). Pero suben muy rápido Vitest y
-  Playwright. Suben 14 puntos en un año.
-- Para guardar datos: PostgreSQL pasa a MySQL. PostgreSQL 59 %, MySQL 54 %.
+- Para probar: Jest (pruebas de JavaScript) se usa más (74 %). Pero suben muy
+  rápido Vitest (pruebas con Vite) y Playwright (pruebas en navegador). Suben
+  14 puntos en un año.
+- Para guardar datos: PostgreSQL pasa a MySQL (ambas son bases de datos
+  relacionales). PostgreSQL 59 %, MySQL 54 %.
   (JetBrains 2026). Una base de datos es el armario donde guardas todo.
 
 
 LA FOTO FIJA · PARA IA (ayudantes)
 
-Un agente es un programa que hace tareas solo.
+Un agente (Claude Code, Copilot) es un programa que hace tareas solo.
 Un token es un trocito de texto. La IA cobra por trocitos.
 
-- Lo más usado: Claude Code 66 % y GitHub Copilot 59 %. Para organizar
-  agentes: LangChain 30 % y el kit de OpenAI 24 %. Para automatizar:
-  Make 39 % y n8n 33 %. (Stack Overflow 2026)
+- Lo más usado: Claude Code 66 % (agente en la terminal) y GitHub Copilot
+  59 % (asistente en el editor). Para organizar agentes: LangChain 30 %
+  (librería para encadenar modelos) y el kit de OpenAI 24 %. Para automatizar:
+  Make 39 % y n8n 33 % (bloques que conectan servicios). (Stack Overflow 2026)
 - El 61 % usa más de un modelo. Había 47 modelos en uso en septiembre. El
   63 % deja que Copilot elija solo. (Octoverse 2026)
 - Más de la mitad usa agentes en más del 60 % de su trabajo. (JetBrains 2026)
@@ -47,36 +54,39 @@ Un token es un trocito de texto. La IA cobra por trocitos.
 NOVEDADES · SOLO DE ESAS HERRAMIENTAS
 
 1 · Montar la web — Vite va a pasar a React
-Vite ya lo usa el 84 % y es el más querido. React también lo usa el 84 %,
-pero cada año gusta menos. Si empiezas algo nuevo, Vite es la apuesta
-segura. Si sigues con webpack, sufres más.
+Vite (el empaquetador) ya lo usa el 84 % y es el más querido. React (la
+librería de interfaz) también lo usa el 84 %, pero cada año gusta menos. Si
+empiezas algo nuevo, Vite es la apuesta segura. Si sigues con webpack, sufres
+más.
 (State of JS 2025 + Stack Overflow 2026 · 10 min)
 
 2 · Probar — Vitest y Playwright suben como la espuma
-Jest sigue el más usado para probar, con 74 %. Pero Vitest y Playwright
-suben 14 puntos en un año. Es la subida más grande de todas. Van con Vite:
-rápidas y simples. Si ves un curso nuevo, que enseñe estos dos.
+Jest (pruebas de JavaScript) sigue el más usado para probar, con 74 %. Pero
+Vitest (pruebas con Vite) y Playwright (pruebas en navegador) suben 14 puntos
+en un año. Es la subida más grande de todas. Van con Vite: rápidas y simples.
+Si ves un curso nuevo, que enseñe estos dos.
 (State of JS 2025 · 5 min)
 
 3 · IA líder — El código limpio paga 40 % menos de IA
-Claude Code (66 %) y Copilot (59 %) son los ayudantes más usados. Un estudio
-con más de 1.000 proyectos dice: con código limpio, la IA gasta 40 % menos
-de trocitos y acierta casi siempre. Tú pagas por trocitos. El ahorro no está
-en cambiar de ayudante. Está en limpiar antes.
+Claude Code (66 %, agente en la terminal) y Copilot (59 %, asistente en el
+editor) son los ayudantes más usados. Un estudio con más de 1.000 proyectos
+dice: con código limpio, la IA gasta 40 % menos de trocitos y acierta casi
+siempre. Tú pagas por trocitos. El ahorro no está en cambiar de ayudante.
+Está en limpiar antes.
 (InfoQ, 19/11/2026 · 10 min)
 
 4 · Guardar datos — PostgreSQL 19 arregla un susto clásico
-Salió la versión 19 del armario más usado (59 % frente a 54 % de MySQL).
-Trae "lee lo que acabas de escribir": hay una base que escribe y copias que
-leen. Antes guardabas y al leer no salía. Ahora la copia espera unas décimas
-y responde bien.
+Salió la versión 19 de PostgreSQL, el armario más usado (59 % frente a 54 %
+de MySQL). Trae "lee lo que acabas de escribir": hay una base que escribe y
+copias que leen. Antes guardabas y al leer no salía. Ahora la copia espera
+unas décimas y responde bien.
 (Simon Willison, 19/11/2026 · 5 min)
 
 En una línea:
-- Google regala Substrate y gVisor (jaulas para agentes; encaja con que el
-  40 % de los cambios los empieza ya un agente).
-- Next.js se usa mucho pero su nota cae a 55 %; Astro gusta mucho más (uso
-  no es amor).
+- Google regala Substrate y gVisor (cajas aisladas, sandbox, para ejecutar
+  agentes; encaja con que el 40 % de los cambios los empieza ya un agente).
+- Next.js (framework de React) se usa mucho pero su nota cae a 55 %; Astro
+  (framework de webs de contenido) gusta mucho más (uso no es amor).
 
 —
 RADAR TECH · Nº 002 · 21·11·2026
